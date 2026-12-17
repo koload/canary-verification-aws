@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Django / lokalne bazy / dane eksperymentów
+*.sqlite3
+*.log
+experiments/raw/*.csv
+
+# Terraform (stan infrastruktury może zawierać sekrety)
+**/.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+!*.tfvars.example
+.terraform.lock.hcl
+
+# Sekrety i środowisko
+.env
+.env.*
+!.env.example
+
+# Edytory i system
+.vscode/
+.idea/
+.DS_Store
+EOF
